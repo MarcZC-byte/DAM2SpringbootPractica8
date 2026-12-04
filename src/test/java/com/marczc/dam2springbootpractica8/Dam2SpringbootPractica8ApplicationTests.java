@@ -1,0 +1,13 @@
+package com.marczc.dam2springbootpractica8;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Dam2SpringbootPractica8ApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
